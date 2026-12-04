@@ -318,24 +318,6 @@ public class BracketParser
     }
 
     /**
-     * Peeks a queue the parser has already checked is not empty.
-     *
-     * @param q a non-empty queue
-     * @return the head element
-     */
-    private static String peek( MyQueue q )
-    {
-        try
-        {
-            return q.peek();
-        }
-        catch( EmptyQueueException e )
-        {
-            throw new IllegalStateException( "Parser queue was unexpectedly empty.", e );
-        }
-    }
-
-    /**
      * Dequeues from a queue the parser has already checked is not empty.
      *
      * @param q a non-empty queue
