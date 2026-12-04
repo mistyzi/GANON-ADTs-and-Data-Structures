@@ -26,7 +26,6 @@ import utilities.StackADT;
  */
 public class MyStack implements StackADT
 {
-	
 	   /** Backing list; the last element in the list is the top of the stack. */
     private final MyArrayList list;
 
