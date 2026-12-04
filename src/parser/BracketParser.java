@@ -62,12 +62,13 @@ public class BracketParser
     private MyQueue extrasQ;
 
     /**
-     * Creates a parser that skips {@code <} and {@code >} when they look like
-     * comparison operators.
+     * Creates a parser that treats every {@code <} and {@code >} as a bracket,
+     * including comparison operators such as {@code a < b}. This matches the
+     * assignment rules and is the default used by {@code ParserApp}.
      */
     public BracketParser()
     {
-        this( false );
+        this( true );
     }
 
     /**
